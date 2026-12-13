@@ -1,0 +1,153 @@
+{
+  "preprocessing_scheme": "ADASYN + Z-Score (StandardScaler)",
+  "train_distribution_after_adasyn": {
+    "0": 3888,
+    "1": 3949
+  },
+  "test_distribution_original": {
+    "0": 972,
+    "1": 50
+  },
+  "models": [
+    {
+      "name": "Model 1",
+      "note": "1 Layer (16 neuron)",
+      "hidden_layers": [
+        16
+      ],
+      "hidden_layer": "16",
+      "jumlah_layer": 1,
+      "total_node": 16,
+      "learning_rate": 0.1,
+      "epoch": 200,
+      "batch_size": 64,
+      "accuracy": 0.7515,
+      "precision": 0.1331,
+      "recall": 0.74,
+      "f1_score": 0.2256,
+      "roc_auc": 0.8174,
+      "tn": 731,
+      "fp": 241,
+      "fn": 13,
+      "tp": 37,
+      "n_iter": 200,
+      "final_loss": 0.481376
+    },
+    {
+      "name": "Model 2 (Ref)",
+      "note": "1 Layer (29 neuron & LR 0.01 sama dgn Skema 5 jurnal)",
+      "hidden_layers": [
+        29
+      ],
+      "hidden_layer": "29",
+      "jumlah_layer": 1,
+      "total_node": 29,
+      "learning_rate": 0.01,
+      "epoch": 250,
+      "batch_size": 64,
+      "accuracy": 0.6849,
+      "precision": 0.1069,
+      "recall": 0.74,
+      "f1_score": 0.1869,
+      "roc_auc": 0.8063,
+      "tn": 663,
+      "fp": 309,
+      "fn": 13,
+      "tp": 37,
+      "n_iter": 250,
+      "final_loss": 0.434192
+    },
+    {
+      "name": "Model 3",
+      "note": "1 Layer (32 neuron)",
+      "hidden_layers": [
+        32
+      ],
+      "hidden_layer": "32",
+      "jumlah_layer": 1,
+      "total_node": 32,
+      "learning_rate": 0.001,
+      "epoch": 300,
+      "batch_size": 64,
+      "accuracy": 0.7466,
+      "precision": 0.1333,
+      "recall": 0.76,
+      "f1_score": 0.2269,
+      "roc_auc": 0.8266,
+      "tn": 725,
+      "fp": 247,
+      "fn": 12,
+      "tp": 38,
+      "n_iter": 300,
+      "final_loss": 0.424467
+    },
+    {
+      "name": "Model 4",
+      "note": "2 Layer (32-16 neuron)",
+      "hidden_layers": [
+        32,
+        16
+      ],
+      "hidden_layer": "32-16",
+      "jumlah_layer": 2,
+      "total_node": 48,
+      "learning_rate": 0.0001,
+      "epoch": 350,
+      "batch_size": 64,
+      "accuracy": 0.7935,
+      "precision": 0.1454,
+      "recall": 0.66,
+      "f1_score": 0.2383,
+      "roc_auc": 0.798,
+      "tn": 778,
+      "fp": 194,
+      "fn": 17,
+      "tp": 33,
+      "n_iter": 350,
+      "final_loss": 0.396315
+    }
+  ],
+  "best_model": {
+    "name": "Model 3",
+    "architecture": [
+      32
+    ],
+    "epoch": 300,
+    "metrics": {
+      "accuracy": 0.7466,
+      "precision": 0.1333,
+      "recall": 0.76,
+      "f1_score": 0.2269,
+      "roc_auc": 0.8266,
+      "confusion_matrix": [
+        [
+          725,
+          247
+        ],
+        [
+          12,
+          38
+        ]
+      ]
+    },
+    "hyperparameters": {
+      "activation_hidden": "relu",
+      "activation_output": "logistic (sigmoid)",
+      "optimizer": "adam",
+      "alpha_l2": 0.5,
+      "learning_rate_init": 0.001,
+      "max_iter": 300,
+      "batch_size": 64,
+      "early_stopping": false,
+      "n_iter_converged": 300
+    }
+  },
+  "visualizations": [
+    "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\experiments\\fig_04_adasyn_before_after.png",
+    "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\experiments\\fig_05_model_comparison.png",
+    "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\experiments\\fig_06_loss_curves.png",
+    "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\experiments\\fig_07_confusion_matrices.png",
+    "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\experiments\\fig_08_roc_curves.png"
+  ],
+  "model_bundle_path": "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\models\\best_bpnn_bundle.joblib"
+}

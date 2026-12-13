@@ -1,0 +1,5 @@
+name,note,hidden_layers,hidden_layer,jumlah_layer,total_node,learning_rate,epoch,batch_size,accuracy,precision,recall,f1_score,roc_auc,tn,fp,fn,tp,n_iter,final_loss
+Model 1,1 Layer (16 neuron),[16],16,1,16,0.1,200,64,0.7515,0.1331,0.74,0.2256,0.8174,731,241,13,37,200,0.481376
+Model 2 (Ref),1 Layer (29 neuron & LR 0.01 sama dgn Skema 5 jurnal),[29],29,1,29,0.01,250,64,0.6849,0.1069,0.74,0.1869,0.8063,663,309,13,37,250,0.434192
+Model 3,1 Layer (32 neuron),[32],32,1,32,0.001,300,64,0.7466,0.1333,0.76,0.2269,0.8266,725,247,12,38,300,0.424467
+Model 4,2 Layer (32-16 neuron),"[32, 16]",32-16,2,48,0.0001,350,64,0.7935,0.1454,0.66,0.2383,0.798,778,194,17,33,350,0.396315

@@ -1,0 +1,134 @@
+{
+  "audit_raw": {
+    "raw_shape": {
+      "rows": 5110,
+      "cols": 12
+    },
+    "columns": [
+      "id",
+      "gender",
+      "age",
+      "hypertension",
+      "heart_disease",
+      "ever_married",
+      "work_type",
+      "Residence_type",
+      "avg_glucose_level",
+      "bmi",
+      "smoking_status",
+      "stroke"
+    ],
+    "missing_values": {
+      "id": 0,
+      "gender": 0,
+      "age": 0,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "ever_married": 0,
+      "work_type": 0,
+      "Residence_type": 0,
+      "avg_glucose_level": 0,
+      "bmi": 201,
+      "smoking_status": 0,
+      "stroke": 0
+    },
+    "bmi_missing_by_stroke": {
+      "0": {
+        "bmi_present": 4700,
+        "bmi_missing": 161
+      },
+      "1": {
+        "bmi_present": 209,
+        "bmi_missing": 40
+      }
+    },
+    "exact_duplicate_rows": 0,
+    "duplicate_ids": 0,
+    "feature_duplicates_without_id": 0,
+    "gender_counts": {
+      "Female": 2994,
+      "Male": 2115,
+      "Other": 1
+    },
+    "smoking_status_counts": {
+      "never smoked": 1892,
+      "Unknown": 1544,
+      "formerly smoked": 885,
+      "smokes": 789
+    },
+    "stroke_distribution": {
+      "0": 4861,
+      "1": 249
+    },
+    "iqr_analysis": {
+      "age": {
+        "q1": 25.0,
+        "median": 45.0,
+        "q3": 61.0,
+        "iqr": 36.0,
+        "lower_bound": -29.0,
+        "upper_bound": 115.0,
+        "outliers_low": 0,
+        "outliers_high": 0,
+        "outliers_total": 0,
+        "min": 0.08,
+        "max": 82.0,
+        "skewness": -0.1371
+      },
+      "avg_glucose_level": {
+        "q1": 77.245,
+        "median": 91.885,
+        "q3": 114.09,
+        "iqr": 36.845,
+        "lower_bound": 21.9775,
+        "upper_bound": 169.3575,
+        "outliers_low": 0,
+        "outliers_high": 627,
+        "outliers_total": 627,
+        "min": 55.12,
+        "max": 271.74,
+        "skewness": 1.5723
+      },
+      "bmi": {
+        "q1": 23.5,
+        "median": 28.1,
+        "q3": 33.1,
+        "iqr": 9.6,
+        "lower_bound": 9.1,
+        "upper_bound": 47.5,
+        "outliers_low": 0,
+        "outliers_high": 110,
+        "outliers_total": 110,
+        "min": 10.3,
+        "max": 97.6,
+        "skewness": 1.0553
+      }
+    }
+  },
+  "cleaning_log": {
+    "dropped_columns": [
+      "id"
+    ],
+    "duplicates_removed": 0,
+    "gender_other_removed": 1,
+    "bmi_missing_count": 201,
+    "bmi_global_median_for_eda": 28.1,
+    "cleaned_shape": {
+      "rows": 5109,
+      "cols": 11
+    },
+    "cleaned_stroke_distribution": {
+      "0": 4860,
+      "1": 249
+    }
+  },
+  "outputs": {
+    "clean_base_csv": "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\Dataset\\stroke_cleaned_base.csv",
+    "clean_imputed_csv": "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\Dataset\\stroke_cleaned_imputed.csv",
+    "visualizations": [
+      "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\cleaning\\fig_01_missing_bmi_by_stroke.png",
+      "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\cleaning\\fig_02_numeric_outliers_boxplot.png",
+      "C:\\Users\\nanob\\OneDrive\\Dokumen\\Kuliah\\Data_Sains\\PROJECT_AKHIR (stroke)\\outputs\\cleaning\\fig_03_class_distribution.png"
+    ]
+  }
+}
